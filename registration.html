@@ -1,35 +1,19 @@
 <html>
 <head>
-    <title>Pet SalonRegistration table </title>
+    <title>Pet Salon - Registration Table</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <nav>
+
+    <nav>
         <a href="#">Pet Salon</a>
         <a href="#">About Us</a>
         <a href="#">Services</a>
         <a href="registration.html">Registration</a>
     </nav>
 
-<div class="main-container">
+    <div class="main-container">
         
-        <section>
-            <h2>Registered Pets</h2>
-            <table class="pet-table">
-                <thead>
-                    <tr>
-                        <th>Name</th>
-                        <th>Age</th>
-                        <th>Gender</th>
-                        <th>Service</th>
-                        <th>Breed</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody id="petTableBody"></tbody>
-            </table>
-        </section>
-
         <section>
             <h2>Registration Form</h2>
             <form id="petForm">
@@ -69,16 +53,32 @@
                     </select>
                 </div>
 
-                <div class="button-group">
+             <div class="button-group">
                     <button type="button" class="btn-register" onclick="registerPet()">Register</button>
                     <button type="button" class="btn-reset" onclick="resetForm()">Reset</button>
                 </div>
 
             </form>
         </section>
+
+        <section>
+            <h2>Registered Pets</h2>
+            <table class="pet-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Service</th>
+                        <th>Breed</th>
+                  <th>Action</th>
+                    </tr>
+                </thead>   <tbody id="petTableBody"></tbody>
+            </table>
+        </section>
+        
     </div>
 
     <script src="registration.js"></script>
-
 </body>
 </html>
