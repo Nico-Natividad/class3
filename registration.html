@@ -1,0 +1,84 @@
+<html>
+<head>
+    <title>Pet SalonRegistration table </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav>
+        <a href="#">Pet Salon</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="registration.html">Registration</a>
+    </nav>
+
+<div class="main-container">
+        
+        <section>
+            <h2>Registered Pets</h2>
+            <table class="pet-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Service</th>
+                        <th>Breed</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="petTableBody"></tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Registration Form</h2>
+            <form id="petForm">
+                
+                <div class="form-group">
+                    <label>Name:</label>
+                    <input type="text" id="inputName" placeholder="Pet name">
+                </div>
+                
+                <div class="form-group">
+                    <label>Age:</label>
+                    <input type="number" id="inputAge" placeholder="Pet age">
+                </div>
+
+                <div class="form-group">
+                    <label>Breed:</label>
+                    <input type="text" id="inputBreed" placeholder="Pet breed">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <select id="inputGender">
+                        <option value="">Select gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Service:</label>
+                    <select id="inputService">
+                        <option value="">Select service</option>
+                        <option value="Grooming">Grooming</option>
+                        <option value="Wash">Wash</option>
+                        <option value="Nail cut">Nail cut</option>
+                        <option value="Ear cleaning">Ear cleaning</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="btn-register" onclick="registerPet()">Register</button>
+                    <button type="button" class="btn-reset" onclick="resetForm()">Reset</button>
+                </div>
+
+            </form>
+        </section>
+    </div>
+
+    <script src="registration.js"></script>
+
+</body>
+</html>
